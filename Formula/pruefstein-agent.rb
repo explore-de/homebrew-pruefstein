@@ -21,13 +21,13 @@ class PruefsteinAgent < Formula
   # checksums on its own. Homebrew reads the version back out of the filename.
   on_macos do
     on_arm do
-      url "https://github.com/explore-de/pruefstein/releases/download/v1.0.8/pruefstein-agent-1.0.8-darwin-arm64.tar.gz"
-      sha256 "af3ea3c5a04823ab65e58bfe320b63a5feaecd7cce07c953a9d92237feabb466"
+      url "https://github.com/explore-de/pruefstein/releases/download/v1.0.9/pruefstein-agent-1.0.9-darwin-arm64.tar.gz"
+      sha256 "e928506d58a75d331d1a8597a7a53d7b2e88c286e2674aa87fa154108f20e95c"
     end
 
     on_intel do
-      url "https://github.com/explore-de/pruefstein/releases/download/v1.0.8/pruefstein-agent-1.0.8-darwin-amd64.tar.gz"
-      sha256 "e6b548699e2a9a6673cd9cbe481910fe35a1bd44b453e58c3ddcc6a7e04f59a3"
+      url "https://github.com/explore-de/pruefstein/releases/download/v1.0.9/pruefstein-agent-1.0.9-darwin-amd64.tar.gz"
+      sha256 "7a34c0b33c0001d56d7417151cec528d19fbaf86ad8094587610f553ec060e00"
     end
   end
 
